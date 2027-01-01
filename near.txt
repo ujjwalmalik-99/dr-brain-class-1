@@ -1,0 +1,309 @@
+# word: other words that mean nearly the same. They are never wrong answers for each other.
+angry: black
+answer: field, say, tell, work
+arm: branch
+ask: call, draw, question, take, word
+baby: child, sister, small
+back: game, go, play, second
+bad: big, dirty, hard, naughty, poor, sad, sorry
+bag: catch, flag, pocket
+ball: egg, wind
+bathe: clean
+bear: fruit, make, pig, seed, stand, stomach, take, wear
+bed: know, love, neck, plant, take
+behind: down, slow, tail
+belt: knock, sing
+big: bad, deep, heavy, long
+bird: doll
+black: angry, colour, dark, dirty
+blood: line
+blue: colour, dark, dirty, down, naughty, sorry
+boat: ride
+bone: take
+book: keep, word
+bowl: pan, plate, play, pot, wheel
+box: fight
+boy: son
+branch: arm, leg
+brave: game
+bread: cabbage, sugar
+break: dance, fall, fly, give, go, run, sing, stop, tell, wear, work
+breakfast: eat, feed, give
+bridge: tie
+bring: draw, make, play, pull, take, work
+brown: colour, cook
+buffalo: cow
+butterfly: open, speak
+buy: take
+cabbage: bread, sugar
+call: ask, cry, name, play, read, ring, say, see, song, stop, table, tell, wake
+cap: roof
+carpenter: work
+cart: draw, pull
+cat: sick
+catch: bag, draw, find, fish, frog, learn, play, pull, rope, run, see, stop, take, work
+chair: head
+cheek: face, speak
+child: baby
+circle: go, rope, round
+clean: bathe, dust, easy, empty, fresh, light, neat, soap, take, wash, white
+climb: jump, ride, skin
+clock: time
+close: draw, good, hot, near, stop
+cloud: fog, hide, wet
+cold: far, raw
+colour: black, blue, brown, green, purple, silver, touch, white, work, yellow
+come: fall, go, make, near, run, see, seed
+cook: brown, keep, make
+count: find
+cow: buffalo
+cry: call, want
+cut: go, make, pink, run, stop, swing, tail, tailor, thin, throw, work, write
+dance: break, kick
+dark: black, blue, night, shadow, sorry, sour
+daughter: girl
+deep: big, heavy, rich
+difficult: hard, tall
+dirty: bad, black, blue, mud, soil
+dog: tail, tree
+doll: bird
+down: behind, blue, drink, eat, weak
+draw: ask, bring, cart, catch, close, fire, go, line, make, milk, pen, pull, run, take, thin, thread, tie, write
+drink: down, give, take
+dry: thirsty
+dust: clean
+earth: hide, world
+easy: clean, light, rich, slow, soft
+eat: breakfast, down, feed, pig, take, wolf
+egg: ball
+empty: clean, hungry, take, white
+eye: heart
+face: cheek, line, play
+fall: break, come, flag, fly, go, light, rain, slow, start
+family: house
+far: cold, long, right
+fast: hot
+fat: heavy, rich
+father: make, mother
+feed: breakfast, eat, give, run, take, work
+field: answer, play, take
+fight: box, kick, push, stand
+find: catch, count, learn, make, see, take
+finger: thumb, touch
+fire: draw, make, wake
+first: start
+fish: catch
+flag: bag, fall
+floor: story
+fly: break, fall, go, kite, run, wing
+fog: cloud, hide, wet
+foot: walk
+forest: plant, wood
+fort: palace, room
+fox: throw
+fresh: clean, good, hot, new, strong, sweet, wet
+frog: catch
+fruit: bear
+full: good, heavy, rich, round
+game: back, brave, play
+ginger: spice
+girl: daughter
+give: break, breakfast, drink, feed, hand, make, open, say, tell, think, throw
+go: back, break, circle, come, cut, draw, fall, fly, jump, knock, live, open, pan, pink, play, push, ride, ring, round, run, sing, sit, start, stop, swim, swing, take, thread, walk, wheel, wind, wing, work
+gold: golden
+golden: gold, happy
+good: close, fresh, full, hot, near, neat, right, ripe, well, white
+grass: open, pot, shop, smoke
+green: colour, sick
+guard: sit
+hand: give, take
+happy: golden
+hard: bad, difficult, heavy, strong, tall
+head: chair, make, question, take, tree
+heart: eye
+heavy: big, deep, fat, full, hard
+help: work
+hide: cloud, earth, fog, skin
+honey: love
+hot: close, fast, fresh, good, live, near, new, white
+house: family, hut
+hungry: empty, thirsty
+hut: house
+I: one
+inside: wrong
+jump: climb, go, start
+keep: book, cook, make, ride, salt
+key: name
+kick: dance, fight
+king: queen
+kite: fly
+knife: tongue
+knock: belt, go, pink, round
+know: bed, live, love, neck, see, take, tell, think
+lazy: slow
+leaf: thumb
+learn: catch, find, read, see, take, teach
+left: near
+leg: branch
+letter: write
+light: clean, easy, fall, sick, soft, thin, weak, white
+line: blood, draw, face, write
+lip: mouth
+live: go, hot, know, nest, people, pig, room, see, swing
+lock: make, ride, throw
+long: big, far, tall, want
+love: bed, honey, know, neck, take
+make: bear, bring, come, cook, cut, draw, father, find, fire, give, head, keep, lock, mother, name, play, pull, pulse, see, start, take, throw, wet, work, write
+man: work, world
+market: sell, shop
+milk: draw
+monkey: potter, work
+more: very
+mother: father, make
+mountain: pot
+mouse: walk
+mouth: lip, read, sing, speak, touch
+mud: dirty, soil
+nail: play, win
+name: call, key, make, plant
+naughty: bad, blue
+near: close, come, good, hot, left, push
+neat: clean, good
+neck: bed, know, love, spoon
+nest: live, plant
+new: fresh, hot, raw, young
+night: dark
+nose: push, wind
+now: today
+old: yellow
+one: i
+open: butterfly, give, go, grass, raw, start
+outside: right
+page: work
+palace: fort, room
+pan: bowl, go, plate, pot, wash
+pen: draw, write
+people: live
+picture: see
+pig: bear, eat, live
+pink: cut, go, knock
+plant: bed, forest, name, nest, pot, root, tree
+plate: bowl, pan, pot, silver
+play: back, bowl, bring, call, catch, face, field, game, go, make, nail, run, see, start, swing, take, tongue, toy, walk, work
+pocket: bag, take
+poor: bad
+pot: bowl, grass, mountain, pan, plant, plate, smoke
+potter: monkey, work
+pull: bring, cart, catch, draw, make, take, thread
+pulse: make
+purple: colour
+push: fight, go, near, nose, sell
+queen: king
+question: ask, head
+rabbit: run
+rain: fall, storm
+raw: cold, new, open
+read: call, learn, mouth, say, see, speak, take
+rich: deep, easy, fat, full
+ride: boat, climb, go, keep, lock, sit, thumb, wheel
+right: far, good, outside, ripe
+ring: call, go, touch
+ripe: good, right
+road: way
+roof: cap
+room: fort, live, palace, way
+root: plant
+rope: catch, circle, tie
+round: circle, full, go, knock, say
+run: break, catch, come, cut, draw, feed, fly, go, play, rabbit, thread, win, work
+sad: bad, sorry
+salt: keep, sharp, spice
+say: answer, call, give, read, round, speak, tell
+second: back
+see: call, catch, come, find, know, learn, live, make, picture, play, read, take, think
+seed: bear, come, take
+sell: market, push
+shadow: dark, tail
+sharp: salt
+shop: grass, market
+sick: cat, green, light, thin, weak
+silver: colour, plate
+sing: belt, break, go, mouth, speak
+sister: baby
+sit: go, guard, ride
+skin: climb, hide
+slow: behind, easy, fall, lazy
+small: baby, soft, young
+smoke: grass, pot, take
+snake: thread, wind
+soap: clean
+soft: easy, light, small
+soil: dirty, mud
+son: boy, word
+song: call
+sorry: bad, blue, dark, sad
+sour: dark, work
+speak: butterfly, cheek, mouth, read, say, sing, tell
+spice: ginger, salt
+spoon: neck, take
+stand: bear, fight, stomach, wash
+start: fall, first, go, jump, make, open, play
+stomach: bear, stand
+stone: take
+stop: break, call, catch, close, cut, go
+storm: rain
+story: floor
+strong: fresh, hard
+sugar: bread, cabbage
+sun: sunday, sunlight
+Sunday: sun
+sunlight: sun
+sweet: fresh
+swim: go
+swing: cut, go, live, play, take, work
+table: call
+tail: behind, cut, dog, shadow, tree
+tailor: cut
+take: ask, bear, bed, bone, bring, buy, catch, clean, draw, drink, eat, empty, feed, field, find, go, hand, head, know, learn, love, make, play, pocket, pull, read, see, seed, smoke, spoon, stone, swing, throw, touch, wash, win, work
+tall: difficult, hard, long
+teach: learn
+tell: answer, break, call, give, know, say, speak
+thin: cut, draw, light, sick, weak
+think: give, know, see
+thirsty: dry, hungry
+thread: draw, go, pull, run, snake, wind
+throw: cut, fox, give, lock, make, take, work
+thumb: finger, leaf, ride, touch
+tie: bridge, draw, rope
+time: clock
+today: now
+tongue: knife, play
+touch: colour, finger, mouth, ring, take, thumb, work
+toy: play
+tree: dog, head, plant, tail
+very: more
+wait: work
+wake: call, fire
+walk: foot, go, mouse, play
+want: cry, long
+wash: clean, pan, stand, take, wet
+water: wet
+way: road, room
+weak: down, light, sick, thin
+wear: bear, break
+well: good
+wet: cloud, fog, fresh, make, wash, water
+wheel: bowl, go, ride
+white: clean, colour, empty, good, hot, light
+win: nail, run, take, work
+wind: ball, go, nose, snake, thread
+wing: fly, go
+wolf: eat
+wood: forest
+word: ask, book, son
+work: answer, break, bring, carpenter, catch, colour, cut, feed, go, help, make, man, monkey, page, play, potter, run, sour, swing, take, throw, touch, wait, win
+world: earth, man
+write: cut, draw, letter, line, make, pen
+wrong: inside
+yellow: colour, old
+young: new, small
